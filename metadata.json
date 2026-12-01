@@ -1,0 +1,6 @@
+{
+  "name": "Ilha de Sobrevivência",
+  "description": "Jogo de sobrevivência 2D em pixel art com visão de cima em 3/4 construído com Phaser e TypeScript.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
